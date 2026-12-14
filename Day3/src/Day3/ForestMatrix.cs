@@ -3,27 +3,27 @@ using System.Numerics;
 public class ForestMatrix
 {
     
-    private readonly MatrixCell[,] _data;
+    private readonly char[,] _data;
 
     public int Height => _data.GetLength(0);
     public int Width => _data.GetLength(1);
     public ForestMatrix(int rows, int length)
     {
-        _data = new MatrixCell[rows,length];
+        _data = new char[rows,length];
     }
 
     public char this [int row, int column]
     {
-        get=> _data[row,column].Value;
-        set=> _data[row,column] = new MatrixCell(row,column,value);
+        get=> _data[row,column];
+        set=> _data[row,column] = value;
     }
 
 
 
     public char this [Position position]
     {
-        get => _data[position.Row,position.Column].Value;
-        set => _data[position.Row,position.Column] = new MatrixCell(position,value);
+        get => _data[position.Row,position.Column];
+        set => _data[position.Row,position.Column] = value;
     }
 
 }

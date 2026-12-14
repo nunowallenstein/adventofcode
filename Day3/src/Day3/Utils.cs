@@ -76,7 +76,7 @@ public static class Utils
         }
         var squareVertices = new Position[]
         {
-       
+
         position + VertixVector(Direction.Itself,size,clockwiseRotationFactor),
         position + VertixVector(Direction.Horizontal,size,clockwiseRotationFactor),
         position + VertixVector(Direction.Vertical,size,clockwiseRotationFactor),
